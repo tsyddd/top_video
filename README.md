@@ -134,3 +134,17 @@ python workflow.py build --workdir out/weekly --provider astra --duration 150 \
 ### B站离线投稿包（恢复）
 `python workflow.py bili-package --run-dir out/weekly --video final.mp4 --cover-4x3 cover43.jpg --cover-16x9 cover169.jpg --brief brief.json --output upload.zip`。
 brief 含 title、description、section、tags、ai_generated:true、local_qa，必要时 additional_credits 文本列表。须有匹配的配乐放行凭据与片外署名；两个封面必须真实 JPEG 对应比例。检查分区、话题、AI 声明和版权后，创作者自行提交。不会登录、上传、发布或修改源影片；正式文件须与 v4 已放行 run 完全匹配；离线打包不是平台审核或发布。
+
+## 模式 B · 原创动漫剧本与参考帧
+
+独立入口 anime.py 使用第三方网关 https://api3.mcben.top/v1/responses 和 gpt-6.3-astra。剧本使用结构化输出，参考帧使用 image_generation 工具。网关会收到创作要求和各场视觉描述，调用可能收费。原 workflow.py 的服务配置保持不变。
+
+安装 requirements.txt 后，在 PowerShell 运行以下命令。密钥仅在当前进程使用。
+
+```powershell
+$env:MCBEN_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'API Key' -AsSecureString)).Password
+python anime.py --brief "雨夜车站，成年女画师把旧车票折成纸船，三场共15秒" --out out/rain --frames 1
+Remove-Item Env:MCBEN_API_KEY
+```
+
+默认生成 script.json 和第一场的 frame-001.png。--frames 0 仅写剧本，--frames 3 生成前三场各一张。相同 brief 和目录会复用已有剧本与图片，修改剧本后请移走需要重做的帧。场间共享文字描述，暂未传入角色参考图。输出供分镜预演使用，正式成片仍需经过 V4 制作审核。

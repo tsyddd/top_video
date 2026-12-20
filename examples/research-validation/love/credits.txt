@@ -1,0 +1,14 @@
+《爱的牺牲》｜片外署名与素材说明
+
+故事：欧·亨利（O. Henry），A Service of Love，收于 The Four Million（1906）。
+英文原著：https://www.gutenberg.org/files/2776/2776-h/2776-h.htm
+取材自公版英文原著；中文字幕、画面和分镜为本样片重新改编。蓝色双环结、工作卡、结尾共同练习及衣物升降篮为此次影像化处理，并非原文引语或真实人物纪录。
+
+配乐：J. S. Bach《平均律钢琴曲集》第一卷，Kimiko Ishizaka 演奏。
+- C 大调前奏曲 BWV 846：0:00–1:16.5、1:53.15–2:24。
+  https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg
+- C 小调前奏曲 BWV 847：1:18–1:54.35，最后约 1.2 秒与前一主题交叉。
+  https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_03_Prelude_No._2_in_C_minor,_BWV_847.ogg
+以上录音均由 Open Well-Tempered Clavier 项目以 CC0 1.0 向公有领域贡献：https://creativecommons.org/publicdomain/zero/1.0/
+修改：截取、分段音量调整、淡入淡出、交叉混合，与自产拟音合成。没有使用 Satie 候选或额外录音。
+拟音：原创程序拟音，非生成式音乐。全片未包含署名或许可文字。未经公开视频平台发布。

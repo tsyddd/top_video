@@ -1,0 +1,11 @@
+{
+  "title": "下一站，天亮",
+  "logline": "一场雨，一列夜车，一个等我回家的人。",
+  "duration_seconds": 16,
+  "scenes": [
+    {"duration_seconds":4,"caption":"末班车开走时，雨还没停。","visual":"雨夜，沿途的楼窗缓缓后退","audio":"雨声和疏落的钢琴"},
+    {"duration_seconds":4,"caption":"我给爸爸发消息：别等了。","visual":"车窗外，列车驶过高架桥","audio":"钢琴，列车节拍"},
+    {"duration_seconds":4,"caption":"他只回了四个字。","visual":"深夜，城市只剩几扇亮窗","audio":"静音"},
+    {"duration_seconds":4,"caption":"“早饭好了。”","visual":"日出，远山和晨光","audio":"钢琴明亮收束"}
+  ]
+}

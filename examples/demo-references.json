@@ -1,0 +1,6 @@
+{"references":[
+ {"reference_id":"own-sample-silence","external_authorized_reference":true,"source_url":null,
+  "observations":[{"time":"0:34","detail":"自制《年度最常听：一段安静》逐层叠加音乐和鼓点。"},{"time":"1:08","detail":"同一节奏从配乐退回三声有实际来源的敲门声。"}]},
+ {"reference_id":"own-sample-cardboard","external_authorized_reference":true,"source_url":null,
+  "observations":[{"time":"0:14","detail":"自制《纸箱一号》用明显的图形轮廓和向上运动表现起飞。"},{"time":"0:21","detail":"月面上的静止与之前的运动反差突出。"}]}
+]}

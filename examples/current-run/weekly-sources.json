@@ -1,0 +1,8 @@
+{"items":[
+ {"id":"nasa-geminids-2026","kind":"trend","platform":"NASA","title":"本周双子座流星雨达到峰值","url":"https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/","published_at":"2026-12-08T17:19:00Z","summary":"NASA 12 月 8 日介绍本周双子座流星雨：12 月 13 至 14 日夜达到峰值。"},
+ {"id":"nasa-apod-20261213","kind":"trend","platform":"NASA","title":"双子座流星雨与 MAGIC 望远镜","url":"https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/","published_at":"2026-12-13","summary":"公开天文栏目说明双子座流星呈现辐射点；作为热点复核，不复用图片。"},
+ {"id":"yt-astra-launch","kind":"video","platform":"youtube","title":"This video was made by GPT-6.3 Astra","url":"https://www.youtube.com/watch?v=i-dwTuumiPA","published_at":"2026-12-11","views":5065,"summary":"OpenAI 官方演示；公开索引快照，不是近七日播放增量。"},
+ {"id":"yt-astra-blender","kind":"video","platform":"youtube","title":"I Let GPT-6.3 Astra Make a 3D Animation From One Prompt","url":"https://www.youtube.com/watch?v=9LixESsOVuI","published_at":"2026-12-13","summary":"发布者称 Astra 在 Blender 做场景、灯光、摄像机、字幕和渲染；流程参考，不声称已按播放验证为爆款。"},
+ {"id":"bili-astra-promo","kind":"video","platform":"bilibili","title":"GPT-6.3 Astra 半小时制作宣传片","url":"https://www.bilibili.com/video/BV1k4ywzBEnn/","published_at":"2026-12-12T03:42:33Z","views":104000,"summary":"公开索引显示约 10.4 万播放，近似快照，不代表实时榜位。仅元数据导入。"},
+ {"id":"bili-astra-examples","kind":"video","platform":"bilibili","title":"GPT-6.3 Astra 11 项深度实测","url":"https://www.bilibili.com/video/BV1utCfz3EP5/","published_at":"2026-12-12T02:55:05Z","summary":"作者给出章节位置，包含由同一模型做出的三蹦子广告与剪辑实验。只使用公开简介，不下载原视频。"}
+]}

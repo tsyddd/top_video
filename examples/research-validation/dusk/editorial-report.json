@@ -1,0 +1,65 @@
+{
+  "schema": "editorial-evidence-v2",
+  "duration_seconds": 144.0,
+  "story_sha256": "9f309814922b4b404e61183749be42dc3dd61c18f72f22545c8cc72e027b430e",
+  "music_plan_sha256": "5f481cf6b7af8031d979fe7d872109d44dee58edc10cb5c312d0110c80a907cb",
+  "source_sha256": {
+    "gymno3.ogg": "20a8311eb71e2675de49fa287ef1c0929962838a6dffd76bbf52851c85d70f5d",
+    "gymno1.ogg": "13e4e03797169392166b9f11d9bf9c421c022b48ad87d9b10bd441ce068502da"
+  },
+  "plan_cues": [
+    {
+      "source_sha256": "20a8311eb71e2675de49fa287ef1c0929962838a6dffd76bbf52851c85d70f5d",
+      "start": 0,
+      "end": 72.4,
+      "offset": 2.8
+    },
+    {
+      "source_sha256": "13e4e03797169392166b9f11d9bf9c421c022b48ad87d9b10bd441ce068502da",
+      "start": 71.3,
+      "end": 123.8,
+      "offset": 7.6
+    },
+    {
+      "source_sha256": "20a8311eb71e2675de49fa287ef1c0929962838a6dffd76bbf52851c85d70f5d",
+      "start": 124.9,
+      "end": 144,
+      "offset": 4.6
+    }
+  ],
+  "story_structure": "validated_fields_and_order_only",
+  "music": {
+    "planned_music_seconds": 142.9,
+    "planned_quiet_seconds": 1.1,
+    "effective_music_seconds": 142.9,
+    "effective_music_intervals": [
+      [
+        0.0,
+        123.8
+      ],
+      [
+        124.9,
+        144.0
+      ]
+    ],
+    "uncovered": [],
+    "quiet_conflicts": [],
+    "early_ending_sources": []
+  },
+  "stem": {
+    "sha256": "5d4f0b53a37e016f94c43985f6864757f060c52c59ace960386c2a4a7687475b",
+    "silences": [
+      [
+        123.784292,
+        124.909333
+      ]
+    ],
+    "unexpected_music_silence": [],
+    "quiet_leak": [],
+    "threshold_db": -55,
+    "min_detectable_silence_seconds": 0.35
+  },
+  "human_listening": "not_verified",
+  "release_approved": false,
+  "status": "measured"
+}

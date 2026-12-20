@@ -1,0 +1,5 @@
+{"items":[
+  {"id":"trend-geminids","kind":"trend","platform":"NASA","title":"双子座流星雨于 12 月 13–14 日见峰","url":"https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/","published_at":"2026-12-08T12:00:00Z","summary":"NASA 的当月天象预告指出双子座流星雨在 12 月 13 日到 14 日夜间达到峰值。发布时间在示例中用于周窗口测试。"},
+  {"id":"reference-bili","kind":"video","platform":"bilibili","title":"B 站条目导入示例：GPT‑6.3 Astra 动效演示","url":"https://www.bilibili.com/video/BV1k4ywzBEnn/","published_at":"2026-12-12T03:42:33Z","summary":"仅用于验证导入；不包含真人或原片素材，也未验证热度。"},
+  {"id":"reference-youtube","kind":"video","platform":"youtube","title":"This video was made by GPT-6.3 Astra","url":"https://www.youtube.com/watch?v=i-dwTuumiPA","published_at":"2026-12-11T12:00:00Z","summary":"导入示例，时间使用发布日占位，不作为排行。"}
+]}

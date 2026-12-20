@@ -1,0 +1,89 @@
+{
+  "duration_seconds": 180,
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 16,
+      "action": "摊主推来满车黄梨，稳住快滚下来的那颗，握紧刻着三道斜痕的车把。0–5 跟车轮；5–9 果子挤压；9–14 推向三痕；14–16 回到满车。",
+      "script_audio": "轮轴、木把轻响；无配乐。",
+      "emotion_change": "热闹→留意细节",
+      "priority_sound": "轮轴、木把轻响",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    },
+    {
+      "id": 2,
+      "start": 16,
+      "end": 43,
+      "action": "道士竖一指，摊主摇头。路人指向一颗磕伤的梨，摊主连那颗也护住。16–24 空手与一指；24–30 拒绝；30–36 给伤斑近景；36–43 收手，留半拍。",
+      "script_audio": "衣袖、摊前人声渐低；无配乐。",
+      "emotion_change": "期待→尴尬",
+      "priority_sound": "衣袖、摊前人声渐低",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    },
+    {
+      "id": 3,
+      "start": 43,
+      "end": 69,
+      "action": "店伙计掏钱买下梨，递给道士。道士几口吃完，亮出梨核，埋下，浇上店里送来的热水。43–49 钱落手、递梨；49–55 两口；55–61 落核；61–69 覆土、热水，镜头留在土面。",
+      "script_audio": "钱响、脆咬两声、水流；无配乐。",
+      "emotion_change": "解围→不解",
+      "priority_sound": "钱响、脆咬两声、水流",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    },
+    {
+      "id": 4,
+      "start": 69,
+      "end": 112,
+      "action": "嫩芽顶开湿土，抽枝展叶，白花成片打开，花瓣落处梨子压弯了枝头。69–74 等芽破土；74–87 沿主干抬镜；87–97 从一朵扩到整冠；97–110 依次挂果；110–112 静候摘梨。",
+      "script_audio": "破土、枝叶、落果前的短暂停顿；74–110 秒试用一条带旋律的器乐，先退乐再分梨。",
+      "emotion_change": "疑惑→惊喜→屏息",
+      "priority_sound": "破土、枝叶、落果前的短暂停顿",
+      "intent": "audition",
+      "cue_in": 74,
+      "cue_out": 110
+    },
+    {
+      "id": 5,
+      "start": 112,
+      "end": 137,
+      "action": "道士接连分梨。卖梨人也挤在人堆里仰头看。树一空，道士砍断树干，扛着离去。112–125 顺梨的运动追到接梨人，再找摊主；125–133 三下砍木；133–137 目送离开。",
+      "script_audio": "接梨、三记木响、渐远脚步；无配乐。",
+      "emotion_change": "兴奋→突然收住",
+      "priority_sound": "接梨、三记木响、渐远脚步",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    },
+    {
+      "id": 6,
+      "start": 137,
+      "end": 161,
+      "action": "摊主回头，车板空空。他去抓车把，手边只剩新断口。他急忙追到墙角。137–144 复用开场车位；144–151 切断口；151–161 追到墙边，不越轴。",
+      "script_audio": "空板回声、急脚步；无配乐。",
+      "emotion_change": "迟疑→慌张",
+      "priority_sound": "空板回声、急脚步",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    },
+    {
+      "id": 7,
+      "start": 161,
+      "end": 180,
+      "action": "墙下躺着一段木头。三道斜痕对上开头的车把。摊主再抬头，道士已没了踪影，满街人笑起来。161–166 先见木头；166–172 同向近景认三痕；172–180 拉回街市，留笑声收尾，不上结语。",
+      "script_audio": "脚步停、短静、街上笑声；无配乐。",
+      "emotion_change": "焦急→恍然→笑出来",
+      "priority_sound": "脚步停、短静、街上笑声",
+      "intent": "none",
+      "cue_in": null,
+      "cue_out": null
+    }
+  ]
+}

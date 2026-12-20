@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "market-clue",
+      "kind": "trend",
+      "platform": "AnyData",
+      "title": "B站视频榜日档：悟空：我留下的证据",
+      "url": "https://getanydata.com/zh/tools/hot-search/bilibili/videos/2026-12-14/",
+      "published_at": "2026-12-14",
+      "summary": "榜单日档日期，不是视频上传日。只从题名取“物证”这一选题线索，不推断镜头或内容。",
+      "original_url": "https://www.bilibili.com/video/BV1aMyPzbEh8/",
+      "ranking_scope": "第三方日档快照，非周榜",
+      "video_published_at": null
+    },
+    {
+      "id": "yt-animation",
+      "kind": "video",
+      "platform": "youtube",
+      "title": "Carmen and Cypher",
+      "url": "https://www.youtube.com/watch?v=7bT326Uqk0U",
+      "published_at": "2026-12-11",
+      "summary": "AI 动画样本；索引观察为 74,430 播放，不推算排名或实时数据。",
+      "ranking_scope": "单条样本"
+    }
+  ]
+}

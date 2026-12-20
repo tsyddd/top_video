@@ -1,0 +1,105 @@
+{
+  "ideation": {
+    "ideas": [
+      {
+        "title": "第七码头的回声",
+        "logline": "等流星的小孩误以为船灯坏了，关掉收音机后才听见爸爸用三下敲击给他报平安。",
+        "hook": "天空还没出现流星，海上先闪了三下。",
+        "sound_rule": "先把三连音藏在配乐，关键一刻收掉音乐，让敲声单独出现。",
+        "evidence_ids": [
+          "trend-geminids"
+        ]
+      },
+      {
+        "title": "没许完的愿",
+        "logline": "小孩举着录音机等流星，却第一次听清了身边人的愿望。",
+        "hook": "录音机先响，天空还没亮。",
+        "sound_rule": "环境声从远到近，结尾留下呼吸声。",
+        "evidence_ids": [
+          "trend-geminids"
+        ]
+      },
+      {
+        "title": "把夜寄回去",
+        "logline": "一个人在城里熄掉窗灯，把一场看不见的流星雨录成声音寄给故乡。",
+        "hook": "黑屏里先响起电话留言。",
+        "sound_rule": "用同一个合成动机区分城市与乡间。",
+        "evidence_ids": [
+          "trend-geminids"
+        ]
+      }
+    ]
+  },
+  "script": {
+    "title": "第七码头的回声",
+    "logline": "流星还没来，码头先收到了三下报平安的敲击。",
+    "duration_seconds": 18,
+    "scenes": [
+      {
+        "duration_seconds": 4,
+        "caption": "海上先闪了三下。",
+        "visual": "全景：远处的船灯在蓝色海面上闪烁，人物转过头。",
+        "audio": "稀疏三音钢琴，波浪声持续。"
+      },
+      {
+        "duration_seconds": 4,
+        "caption": "他以为是收音机坏了。",
+        "visual": "特写：手拧动旋钮，灯忽明忽暗。",
+        "audio": "三音藏进噪声和鼓点，音乐逐渐密起来。"
+      },
+      {
+        "duration_seconds": 5,
+        "caption": "他把音乐关掉。",
+        "visual": "手停住，镜头缓慢移向码头。",
+        "audio": "配乐退出，留短暂安静后响三下木板敲击。"
+      },
+      {
+        "duration_seconds": 5,
+        "caption": "爸回来了。",
+        "visual": "回到海面全景，船灯变暖，天上划过一颗流星。",
+        "audio": "原来的三音轻轻返回，波浪声渐弱。"
+      }
+    ]
+  },
+  "styles": {
+    "own-sample-silence": {
+      "name": "留白悬念",
+      "look": "深蓝低饱和，结尾切暖。",
+      "camera": "全景定位，手部特写引出声音，停在反应上。",
+      "pacing": "前半渐快，揭晓前停一下。",
+      "sound": "三音主题藏进配乐，抽掉音乐后让真实声单独出现。",
+      "avoid": "不复制原片角色、字幕、配乐或逐帧构图。",
+      "observations": [
+        {
+          "time": "0:34",
+          "detail": "乐器叠加。"
+        },
+        {
+          "time": "1:08",
+          "detail": "配乐退去，三声获得意义。"
+        }
+      ],
+      "preset": "quiet_suspense"
+    },
+    "own-sample-cardboard": {
+      "name": "图形冒险",
+      "look": "亮色块和清楚剪影。",
+      "camera": "侧向跟拍，动作结束回全景。",
+      "pacing": "移动时加速，落地时留一拍。",
+      "sound": "音乐强调动作边缘。",
+      "avoid": "不复用角色或具体镜头。",
+      "observations": [
+        {
+          "time": "0:14",
+          "detail": "轮廓与运动方向讲清起飞。"
+        }
+      ],
+      "preset": "bright_adventure"
+    }
+  },
+  "match": {
+    "rationale": "这支故事的反转需要同一声音先当音乐，后当线索；留白比一直快切更容易看到变化。",
+    "adaptation": "保留冷暖和声音让位，不复刻室内、门框和角色构图。",
+    "audio_strategy": "前三音先做动机，第三场停配乐并隔开三声，落点只轻轻回收。"
+  }
+}

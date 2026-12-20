@@ -1,0 +1,103 @@
+{
+  "duration_seconds": 144,
+  "windows": [
+    {
+      "beat": "bench",
+      "start": 0,
+      "end": 16,
+      "kind": "music",
+      "reason": "远景主题保留寻常的黄昏气息"
+    },
+    {
+      "beat": "plea",
+      "start": 16,
+      "end": 47,
+      "kind": "music",
+      "reason": "让青年解释而不提前判定真假"
+    },
+    {
+      "beat": "reject",
+      "start": 47,
+      "end": 63,
+      "kind": "music",
+      "reason": "不切歌，保持疑问延续"
+    },
+    {
+      "beat": "find",
+      "start": 63,
+      "end": 83,
+      "kind": "music",
+      "reason": "包装出现后才改变乐句"
+    },
+    {
+      "beat": "lend",
+      "start": 83,
+      "end": 107,
+      "kind": "music",
+      "reason": "用宽阔旋律表现借钱时主角的把握"
+    },
+    {
+      "beat": "elder",
+      "start": 107,
+      "end": 123.8,
+      "kind": "music",
+      "reason": "温和陈述仍延续误信"
+    },
+    {
+      "beat": "elder",
+      "start": 123.8,
+      "end": 124.9,
+      "kind": "quiet",
+      "reason": "把一拍留给拐杖与衣料，避免音乐预告肥皂归属"
+    },
+    {
+      "beat": "elder",
+      "start": 124.9,
+      "end": 128,
+      "kind": "music",
+      "reason": "老人说出月牙，开场主题回到前景"
+    },
+    {
+      "beat": "payoff",
+      "start": 128,
+      "end": 144,
+      "kind": "music",
+      "reason": "开头旋律回返支撑第二视点与结尾"
+    }
+  ],
+  "cues": [
+    {
+      "file": "gymno3.ogg",
+      "offset": 2.8,
+      "start": 0,
+      "end": 72.4,
+      "role": "score",
+      "gain_db": -3.5,
+      "fade_in": 0.8,
+      "fade_out": 1.1,
+      "job": "陌生人归属未明，先在可疑与同情之间保持距离。"
+    },
+    {
+      "file": "gymno1.ogg",
+      "offset": 7.6,
+      "start": 71.3,
+      "end": 123.8,
+      "role": "score",
+      "gain_db": -3.5,
+      "fade_in": 1.1,
+      "fade_out": 2,
+      "job": "从发现肥皂到借钱；较宽的旋律代表戈茨比确信自己先前判断错了，不替青年背书。"
+    },
+    {
+      "file": "gymno3.ogg",
+      "offset": 4.6,
+      "start": 124.9,
+      "end": 144,
+      "role": "score",
+      "gain_db": -4.5,
+      "fade_in": 0.28,
+      "fade_out": 2.2,
+      "job": "老人说出月牙，先前主题回返；让开头的线索再被理解一次。"
+    }
+  ]
+}

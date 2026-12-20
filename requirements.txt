@@ -1,0 +1,2 @@
+# Contact-sheet rendering only; core workflow is stdlib + FFmpeg.
+Pillow>=10.4,<14

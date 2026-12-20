@@ -1,0 +1,30 @@
+{
+ "model":"gpt-6.3-astra",
+ "ideation":{"ideas":[
+  {"title":"请签收最后一颗流星","logline":"流星雨之夜，一个夜班骑手接下送往旧天文台的不可能订单。包裹里是挣脱的小星星；他追到楼顶才知道，收件人不是某个人，而是整座城。","hook":"倒计时已经开始，订单上的包裹自己眨了一下眼。","sound_rule":"用热门木管配乐带动一路失控的小喜剧，揭晓前抽掉音乐，流星归队后让原旋律回来。","evidence_ids":["nasa-geminids-2026","nasa-apod-20261213"]}
+ ]},
+ "script":{
+  "title":"请签收最后一颗流星",
+  "logline":"夜班骑手追着一个会逃的包裹跑过半座城；到了天文台，他才发现自己真正要送达的不是一颗星，而是一场抬头。",
+  "duration_seconds":84,
+  "scenes":[
+   {"duration_seconds":6,"caption":"订单：请签收最后一颗流星","visual":"倒计时闪现，夜班骑手收到送往废弃天文台的订单。","audio":"热门曲目轻快木管进，订单两次短电子提示。"},
+   {"duration_seconds":7,"caption":"送至：旧天文台","visual":"镜头贴近盒缝，盒中小星星眨眼，骑手凑近。","audio":"旋律延续，眨眼和破箱叠原创滑音。"},
+   {"duration_seconds":8,"caption":"喂！你是包裹，不是骑手！","visual":"小星星脱逃，骑手追过城市街巷。快速横向跟拍和速度线。","audio":"保留木管节奏，补风声和动作落点。"},
+   {"duration_seconds":8,"caption":"别跑！","visual":"小星撞入雨棚，像弹球一样往前。","audio":"原曲切拍，叠雨棚弹跳音。"},
+   {"duration_seconds":9,"caption":"接住了……又没接住。","visual":"伞面接到小星，下一刻把它反弹进废弃天文台。","audio":"木管保持轻快；触伞、反弹有独立滑音。"},
+   {"duration_seconds":9,"caption":"倒计时还在走。","visual":"骑手沿天文台旋梯冲上屋顶。","audio":"保留音乐，踩踏声逐步接近，转入屋顶前拉空。"},
+   {"duration_seconds":7,"caption":"只剩三秒。","visual":"小星停到天文台开关旁边，骑手在城市光源前犹豫。","audio":"52 秒开始降音乐，三次倒计时提示。"},
+   {"duration_seconds":6,"caption":"收件人：全城","visual":"屋顶熄灯，速度线消失，文字揭晓收件人。","audio":"按键声后 BGM 留白，接一小段环境声音。"},
+   {"duration_seconds":8,"caption":"原来它不是要我送它上天。","visual":"小星重新进入流星雨，从特写切到城市大远景。","audio":"60 秒原旋律渐回，加原创新星上扬。"},
+   {"duration_seconds":9,"caption":"是要我让大家，看见这片天。","visual":"街边和窗内的人依次抬头，城市从赶路变为停下来。","audio":"原曲减弱，给流星和群众反应留空间。"},
+   {"duration_seconds":7,"caption":"已签收。","visual":"签收回执及音乐署名，正常结束。","audio":"交付提示音，音乐尾句收束。"}
+  ]
+ },
+ "styles":{
+  "yt-astra-launch":{"preset":"bright_adventure","name":"漫画夜班快递追逐","look":"深靛蓝夜景，薄荷头盔、珊瑚围巾和金色星体追踪角色。","camera":"先极近特写后大远景，横向跟拍，瞬间停格与反弹剪点。","pacing":"开场接单，迅速进入动作，关灯之后拿掉速度线和密集对白。","sound":"俏皮木管节奏推动动作，揭晓处收掉，流星归队后重现。","avoid":"不复刻发布片的剧情、原镜头、配乐或商标。","observations":[{"time":"幕后文字（无时码）","detail":"导演公开不同类型画面与节拍编辑的制作方法；本片转成原创漫画追逐。"}]},
+  "bili-astra-examples":{"preset":"quiet_suspense","name":"夜色悬疑备选","look":"冷灰蓝、稀薄暖色。","camera":"长焦固定构图，中心位置留白。","pacing":"拉长动作之后的反应时间。","sound":"低频环境声做留白，不大面积铺满。","avoid":"仅是本次创作的备选；不声称 B 站片段采用这个风格，不复刻现成画面。","observations":[{"time":"05:14（章标）","detail":"作者标注为三蹦子广告大片，只是候选类型；夜色悬疑为 Astra 的创作备选。"}]}
+ },
+ "selected_reference_id":"yt-astra-launch",
+ "match":{"rationale":"漫画夜班快递追逐比安静悬疑更适合木管的俏皮跳音，笑点有具体动作而不只是标题。","adaptation":"用动作、色彩和镜头尺度跟随两个角色；关灯时切掉速度线，情绪由追逐变成全城抬头。","audio_strategy":"52–54 秒降音乐，54–59 秒留白，60 秒原曲回来。"}
+}

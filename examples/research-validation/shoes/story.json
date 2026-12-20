@@ -1,0 +1,137 @@
+{
+  "title": "两双鞋",
+  "origin": "original_contemporary_fiction",
+  "duration_seconds": 72,
+  "initial_knowledge": [],
+  "beats": [
+    {
+      "start": 0,
+      "end": 10.6,
+      "goal": "女儿想跑进四分钟，和父亲一起起跑。",
+      "action": "同一条线旁露出两双鞋，父亲鞋的红鞋带已松；女儿腕表设为04:00，父女以两指拍掌。",
+      "outcome": "四分钟目标与两人的暗号被建立，父女即将起跑。",
+      "cause": [],
+      "knowledge_in": [],
+      "learns": [
+        "target04",
+        "tap_signal",
+        "loose_lace"
+      ],
+      "because": "设定目标才让后面的等待有可见代价。",
+      "id": "target",
+      "knowledge_evidence": {
+        "target04": "腕表写目标04:00",
+        "tap_signal": "父亲敲女儿掌心两下",
+        "loose_lace": "白鞋红鞋带两根长尾从鞋上垂落；此信息先给观众"
+      }
+    },
+    {
+      "start": 10.6,
+      "end": 28.4,
+      "goal": "女儿维持冲刺节奏，父亲按自己的速度跑。",
+      "action": "女孩在第二圈越拉越快；分切跑步动作、弯道和02:06的时间。",
+      "outcome": "父亲一圈变慢，女儿两圈赶上他，离终点很近。",
+      "cause": [
+        "target"
+      ],
+      "knowledge_in": [
+        "target04"
+      ],
+      "learns": [
+        "lead_gap"
+      ],
+      "because": "目标令她提速，但每人可以各按自己的配速。",
+      "id": "chase",
+      "knowledge_evidence": {
+        "lead_gap": "两人同框后镜头独留女儿，第二圈又追上"
+      }
+    },
+    {
+      "start": 28.4,
+      "end": 38.6,
+      "goal": "女儿先想过线，父亲想继续但鞋带松到脚下。",
+      "action": "红鞋带向足尖晃动，白鞋刹住；终点同框，女儿扭头看父亲。",
+      "outcome": "父亲停在终点前，女儿发现若不等他就能先过线。",
+      "cause": [
+        "chase"
+      ],
+      "knowledge_in": [
+        "lead_gap"
+      ],
+      "learns": [
+        "dad_stopped"
+      ],
+      "because": "父亲停步是先露出的鞋带造成的，不是新插入的障碍。",
+      "id": "obstacle",
+      "knowledge_evidence": {
+        "dad_stopped": "白鞋掠过的鞋带下垂，父亲身体前探手伸开后停止，女儿回看"
+      }
+    },
+    {
+      "start": 38.6,
+      "end": 48.7,
+      "goal": "在创个人纪录与回去陪父亲之间选择。",
+      "action": "蓝鞋先向线前冲，再刹停掉头；女儿蓝袖双手接住红鞋带，交叉拉紧再离开。",
+      "outcome": "父亲能继续跑，女儿用掉了抢在四分钟前过线的时间。",
+      "cause": [
+        "target",
+        "obstacle"
+      ],
+      "knowledge_in": [
+        "target04",
+        "dad_stopped"
+      ],
+      "learns": [
+        "knotted"
+      ],
+      "because": "她看见红鞋已经停下，因此主动改变方向，而不是被拦住。",
+      "id": "choice",
+      "knowledge_evidence": {
+        "knotted": "特写中两条长尾交叉，形成收紧的两道短环"
+      }
+    },
+    {
+      "start": 48.7,
+      "end": 72,
+      "goal": "两人一起完成最后几步。",
+      "action": "腕表跨过04:00；女儿回拍掌心两下，父女并跑，鞋一起越过白线。",
+      "outcome": "腕表记录04:08，没有跑进四分钟；两人却一起到了终点。",
+      "cause": [
+        "target",
+        "choice"
+      ],
+      "knowledge_in": [
+        "target04",
+        "tap_signal",
+        "knotted"
+      ],
+      "learns": [
+        "finished_together"
+      ],
+      "because": "回头已发生，纪录无法拿回，但扎好的鞋和回应的暗号让父女重新起步。",
+      "id": "finish",
+      "knowledge_evidence": {
+        "finished_together": "两双鞋从白线同一侧越过，紧接04:08和并坐镜头"
+      }
+    }
+  ],
+  "payoffs": [
+    {
+      "setup": "target",
+      "payoff": "choice",
+      "clue": "第一镜白鞋拖着两根红鞋带尾。",
+      "reinterpretation": "它既能区分父女，也真实造成父亲必须停步；后来同色鞋带被系好。"
+    },
+    {
+      "setup": "target",
+      "payoff": "finish",
+      "clue": "父亲敲女儿掌心两下才起跑。",
+      "reinterpretation": "早先暗号是出发，后来女儿用同一暗号等父亲，选择一起完赛。"
+    }
+  ],
+  "turn": {
+    "beat": "choice",
+    "choice": "不越线，回去系父亲鞋带。",
+    "consequence": "腕表超了四分钟，但父亲重新下场与她一起越线。"
+  }
+}

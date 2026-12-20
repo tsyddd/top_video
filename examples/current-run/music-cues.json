@@ -1,0 +1,39 @@
+{
+  "duration_seconds":84,
+  "attribution":{
+    "title":"Monkeys Spinning Monkeys",
+    "artist":"Kevin MacLeod (incompetech.com)",
+    "source_url":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+    "license_url":"https://creativecommons.org/licenses/by/4.0/",
+    "trend_url":"https://contentscout.co/sounds/tiktok/",
+    "changes":"Edited: excerpts, fades, and original sound effects mixed in."
+  },
+  "music_cues":[
+    {"start":0,"duration":54,"source_offset":0,"gain":0.53,"fade_in":0.15,"fade_out":2.25},
+    {"start":60,"duration":23.85,"source_offset":69.5,"gain":0.46,"fade_in":1.2,"fade_out":2.3}
+  ],
+  "effects":[
+    {"at":0.32,"duration":0.16,"gain":0.16,"from_hz":1040,"to_hz":760},
+    {"at":0.55,"duration":0.24,"gain":0.13,"from_hz":1370,"to_hz":1040},
+    {"at":6.9,"duration":0.45,"gain":0.24,"from_hz":260,"to_hz":860,"pan":0.33},
+    {"at":8.05,"duration":0.24,"gain":0.15,"from_hz":520,"to_hz":210},
+    {"at":12.76,"duration":0.39,"gain":0.18,"from_hz":225,"to_hz":745,"pan":-0.7},
+    {"at":16.66,"duration":0.23,"gain":0.12,"from_hz":170,"to_hz":320,"pan":0.7},
+    {"at":21.84,"duration":0.26,"gain":0.18,"from_hz":220,"to_hz":1070,"pan":-0.4},
+    {"at":23.87,"duration":0.31,"gain":0.2,"from_hz":770,"to_hz":175,"pan":0.4},
+    {"at":29.25,"duration":0.4,"gain":0.24,"from_hz":430,"to_hz":990,"pan":-0.23},
+    {"at":33.05,"duration":0.65,"gain":0.21,"from_hz":225,"to_hz":1080,"pan":0.55},
+    {"at":38.4,"duration":0.26,"gain":0.12,"from_hz":164,"to_hz":88},
+    {"at":39.02,"duration":0.24,"gain":0.12,"from_hz":158,"to_hz":73},
+    {"at":40.1,"duration":0.29,"gain":0.13,"from_hz":169,"to_hz":88},
+    {"at":46.82,"duration":0.21,"gain":0.1,"from_hz":510,"to_hz":390},
+    {"at":50.96,"duration":0.19,"gain":0.19,"from_hz":810,"to_hz":520},
+    {"at":51.95,"duration":0.19,"gain":0.19,"from_hz":910,"to_hz":610},
+    {"at":52.95,"duration":0.19,"gain":0.22,"from_hz":1070,"to_hz":710},
+    {"at":54,"duration":0.08,"gain":0.22,"from_hz":1180,"to_hz":195},
+    {"at":57.6,"duration":0.95,"gain":0.12,"from_hz":296,"to_hz":442},
+    {"at":60.04,"duration":1.6,"gain":0.22,"from_hz":110,"to_hz":1170,"pan":-0.38},
+    {"at":61.65,"duration":0.9,"gain":0.14,"from_hz":440,"to_hz":880,"pan":0.45},
+    {"at":77.58,"duration":0.38,"gain":0.14,"from_hz":650,"to_hz":1100}
+  ]
+}

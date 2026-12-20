@@ -1,0 +1,90 @@
+{
+  "duration_seconds": 72,
+  "windows": [
+    {
+      "beat": "target",
+      "start": 0,
+      "end": 10.6,
+      "kind": "music",
+      "reason": "吉他先把步频和出发动机提起来，掌声浮在音乐上方。"
+    },
+    {
+      "beat": "chase",
+      "start": 10.6,
+      "end": 28.4,
+      "kind": "music",
+      "reason": "同一支拨弦的脉冲跨过两次时间跳接，不把每切镜都做成重击。"
+    },
+    {
+      "beat": "obstacle",
+      "start": 28.4,
+      "end": 38.6,
+      "kind": "music",
+      "reason": "仍用吉他跟着她主观的计时，轻退让鞋带与鞋底擦响。"
+    },
+    {
+      "beat": "choice",
+      "start": 38.6,
+      "end": 39.25,
+      "kind": "quiet",
+      "reason": "只留滑步擦声与一次呼吸；这是掉头前的0.65秒，不是跳过配乐。"
+    },
+    {
+      "beat": "choice",
+      "start": 39.25,
+      "end": 48.7,
+      "kind": "music",
+      "reason": "同一主题从吉他换为钢琴，不换电影；让选择之后的身体动作松下来。"
+    },
+    {
+      "beat": "finish",
+      "start": 48.7,
+      "end": 72,
+      "kind": "music",
+      "reason": "钢琴跨过超时、再拍手与并跑，白线后短尾淡出，不把超时做成悲剧。"
+    }
+  ],
+  "cues": [
+    {
+      "file": "gentle-guitar.ogg",
+      "offset": 0.2,
+      "start": 0,
+      "end": 38.6,
+      "role": "score",
+      "gain_db": -7.2,
+      "source_url": "https://peritune.com/blog/2018/04/24/gentle_theme/",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Gentle Theme Guitar"
+    },
+    {
+      "file": "gentle-piano.ogg",
+      "offset": 38.66,
+      "start": 39.25,
+      "end": 72,
+      "role": "score",
+      "gain_db": -2.8,
+      "source_url": "https://peritune.com/blog/2018/04/24/gentle_theme/",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Gentle Theme Piano"
+    },
+    {
+      "file": "foley-stem.wav",
+      "offset": 0,
+      "start": 0,
+      "end": 72,
+      "role": "foley",
+      "gain_db": 0
+    }
+  ],
+  "audition": {
+    "same_picture": [
+      34.5,
+      49.5
+    ],
+    "A": "同主题吉他转钢琴（采用）",
+    "B": "全程吉他同主题（反证：和A有相同空拍、镜头、起伏时间）",
+    "none": "同帧同音效，无配乐",
+    "reason": "比较同一个主题的音色切换是否让掉头/转变更明确，不比较哪首更流行。",
+    "listening": "本地机器信号核验；尚未经听众试听，不冒称听过。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "references": [
+    {
+      "reference_id": "yt-animation",
+      "source_url": "https://www.youtube.com/watch?v=7bT326Uqk0U",
+      "observations": [
+        {
+          "time": "2026-12-11 发布日期，非片内时码",
+          "detail": "AI 动画样本；索引观察为 74,430 播放，不推算排名或实时数据。仅确认动画题型，未取画面、镜头、声音。"
+        }
+      ]
+    }
+  ],
+  "reference_only": [
+    {
+      "url": "https://www.bilibili.com/video/BV1aMyPzbEh8/",
+      "observations": [
+        {
+          "time": "2026-12-14 日档",
+          "detail": "榜单日档日期，不是视频上传日。只从题名取“物证”这一选题线索，不推断镜头或内容。"
+        }
+      ]
+    }
+  ]
+}
